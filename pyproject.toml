@@ -1,0 +1,12 @@
+[project]
+name = "fastapi-user-management-platform"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.20.1",
+    "email-validator>=2.4.0",
+    "fastapi[all]>=0.169.0",
+    "psycopg[binary]>=3.3.11",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy>=2.1.10",
+]
