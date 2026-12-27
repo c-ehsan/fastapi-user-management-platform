@@ -4,8 +4,12 @@ __pycache__/
 *$py.class
 
 
-#python-version(uv options)
+#(uv options)
+# python-version
 .python-version
+#uv lock
+uv.lock
+
 # C extensions
 *.so
 
