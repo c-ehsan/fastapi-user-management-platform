@@ -4,6 +4,8 @@ __pycache__/
 *$py.class
 
 
+#alembic options
+alembic.ini
 #(uv options)
 # python-version
 .python-version
