@@ -8,6 +8,7 @@ __pycache__/
 
 #alembic options
 alembic.ini
+migrations/env.py
 #(uv options)
 # python-version
 .python-version
