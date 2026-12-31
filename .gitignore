@@ -10,6 +10,7 @@ __pycache__/
 alembic.ini
 migrations/env.py
 migrations/README
+migrations/script.py.mako
 #(uv options)
 # python-version
 .python-version
