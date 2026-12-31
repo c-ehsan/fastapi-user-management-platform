@@ -4,6 +4,8 @@ __pycache__/
 *$py.class
 
 
+
+
 #alembic options
 alembic.ini
 #(uv options)
@@ -15,6 +17,9 @@ uv.lock
 # C extensions
 *.so
 
+
+#macbook options
+.DS_Store
 # Distribution / packaging
 .Python
 build/
