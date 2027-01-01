@@ -14,7 +14,7 @@ class BaseSchema(BaseModel):
 #Pagination Schema
 class PaginationSchema(BaseModel):
     page:int=Field(...,gt=0,description="The current page number.")
-    limit:int=Field(...,gt=10,description="The maximum number of users returned per page")
+    limit:int=Field(...,gt=0,le=100,description="The maximum number of users returned per page")
     total:int=Field(...,ge=0,description="total pages number")
     pages:int=Field(...,ge=0,description="which pages")
     
